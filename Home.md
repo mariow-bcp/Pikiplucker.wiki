@@ -4,7 +4,7 @@ Pikiplucker is an homebrew game based on Pikmin and Cookie Clicker, but also for
 
 These Platforms are:
 
-Nintendo DS
-PlayStation Portable
-Nintendo Wii
-Nintendo GameCube
+* Nintendo DS
+* PlayStation Portable
+* Nintendo Wii
+* Nintendo GameCube
